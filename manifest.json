@@ -1,0 +1,10 @@
+{
+  "id": "memory-consolidation-graph",
+  "name": "Memory Consolidation Graph",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Grow an Obsidian vault as a threshold-based memory consolidation graph with dream review, orphan triage, and explainable links.",
+  "author": "luoo666",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

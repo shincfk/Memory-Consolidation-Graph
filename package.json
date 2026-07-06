@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-memory-consolidation-graph",
+  "version": "0.1.0",
+  "description": "Obsidian plugin for threshold-based memory consolidation, dream review, orphan triage, and explainable links.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "memory",
+    "knowledge-graph",
+    "llm",
+    "zettelkasten"
+  ],
+  "author": "luoo666",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "^1.5.12",
+    "typescript": "^5.3.3"
+  }
+}
